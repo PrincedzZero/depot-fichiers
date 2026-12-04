@@ -1,0 +1,215 @@
+ROBOT — pack de lancement complet
+
+CONTENU
+- robot-menu.html : le menu ROBOT et ses ecrans Options/Quitter.
+- cinematique-2.mp4 : la cinematographie jouee apres le clic sur JOUER.
+- Lancer-ROBOT.bat : lance le jeu en plein ecran (mode kiosque) dans Chrome ou Edge.
+
+LANCEMENT
+1. Decompressez tout le ZIP dans un meme dossier.
+2. Ne deplacez pas cinematique-2.mp4 : il doit rester a cote de robot-menu.html.
+3. Double-cliquez sur Lancer-ROBOT.bat.
+
+PARCOURS
+- La sequence d'introduction initiale se joue au demarrage.
+- Le title screen ROBOT apparait ensuite.
+- Selectionnez JOUER pour lancer la nouvelle cinematographie (17,2 secondes, avec son).
+- A la fin de la cinematographie, vous arrivez dans la SALLE DE TEST 3D (vide et toute blanche).
+- Pour passer la cinematographie : Echap, Espace, Entree, ou le bouton "Passer" en bas a droite.
+
+SALLE DE TEST (3D)
+- A l'arrivee, l'ecran s'allume comme la vue d'un robot qui s'initialise (environ 6 secondes).
+- Z / Q / S / D : se deplacer | Souris : regarder (cliquez pour capturer la souris)
+- Maj : DASH (ruee dans la direction du regard, flou + bruitage, recharge ~1 s, invulnerable pendant la ruee) | Espace : sauter
+- Clic gauche (maintenu = un tir toutes les 0,4 s environ) : tirer un faisceau laser violet, une fois l'intro de ROBBY terminee.
+- Clic droit (maintenu) : charger le gros rayon rouge, relacher pour tirer (apres que ROBBY t'ait montre le mur).
+- Echap : Options (les memes que sur l'ecran titre) + "Retour au titre". Option "Afficher les FPS".
+- Une musique de tutoriel demarre apres l'initialisation (reglable : Musique d'ambiance / Volume musique).
+- ROBBY, le robot volant, circule dans la salle (bruit de turbines en 3D, volume : Volume des effets).
+  Regardez-le : la camera zoome et il se presente avec sa voix de robot (Entree/Espace pour passer).
+
+CREDITS
+- Modele 3D de ROBBY : "360 Sphere Robot no glass" par mikeramos (Sketchfab)
+- Bras du joueur : "Robot Steampunk 3D-Coat 4.5 PBR" par 3d-coat (Sketchfab), CC-BY 4.0
+  https://sketchfab.com/3d-models/robot-steampunk-3d-coat-45-pbr-91eb0eb061024bf1bc5e3eb5ffe385d8
+  https://sketchfab.com/3d-models/360-sphere-robot-no-glass-c5b68cef43064a0c8840fadf9e6e5ded
+  Licence CC-BY 4.0 : http://creativecommons.org/licenses/by/4.0/ (attribution obligatoire si vous publiez le jeu)
+
+AUDIO
+- La musique d'ambiance du title screen se met en pause pendant la cinematographie.
+- Elle reprend lorsque la cinematographie se termine ou est passee.
+- Les reglages sonores restent disponibles dans OPTIONS.
+
+PLEIN ECRAN
+Le fichier BAT ouvre Chrome ou Edge en mode kiosque, sans barre du navigateur.
+
+FERMETURE
+Choisissez QUITTER puis « Quitter le jeu ».
+Si le navigateur bloque la fermeture par script, utilisez Alt+F4.
+
+TUTORIEL : ROBBY t'explique le tir, une cible sort du mur, tire dessus pour qu'il te felicite.
+Ensuite deux cibles mobiles apparaissent : "Essaie ca, je veux voir tes skills !".
+Attention : si tu tires sur ROBBY, il proteste... puis il s'enerve (yeux rouges).
+
+BRAS : ton bras gauche est visible en vue a la premiere personne. Il se leve quand tu tires, recule a chaque tir et le laser sort de sa main.
+
+SUITE DU TUTORIEL : un mur de blocs en surbrillance apparait. Les petits lasers ne marchent pas dessus : maintiens le clic droit pour charger le rayon (la jauge se remplit en bas a gauche, l'ecran vibre), relache pour detruire le mur.
+
+Le mur detruit revele une salle cachee ROUGE. Ton bras gauche est visible et bouge quand tu marches.
+
+OBJECTIFS : l objectif du moment s affiche en haut a gauche (Parler a ROBBY, Tirer sur la cible, Detruire le mur, Vaincre les ennemis...).
+
+COMBAT : en entrant dans la salle rouge, des robots ennemis apparaissent (3 vagues : 2, 3 puis 4 ennemis).
+- Ils te visent et tirent des lasers rouges : bouge sans cesse (Z/Q/S/D, saut) pour esquiver.
+- Barre INTEGRITE (en bas a gauche) : 100 points. Elle remonte entierement entre deux vagues.
+- Petit laser : 14 degats (28 a la tete). Gros rayon rouge (clic droit maintenu) : detruit un ennemi d'un coup et blesse ceux autour.
+- Si tu tombes a 0, tu reapparais a l'entree de la salle et la vague recommence.
+- Musique de combat (140 BPM) qui s'intensifie avec les vagues et quand ta vie baisse.
+- ROBBY te suit dans la salle rouge, panique et commente le combat (sa voix devient plus aigue).
+- Le gros rayon traverse tout sur son passage : chaque ennemi touche sur la ligne de tir est detruit.
+
+POST-TRAITEMENT : le rendu passe par un traitement d image (lueur/bloom des lasers et des yeux, etalonnage des couleurs, vignette, leger grain). Le dash ajoute un flou radial, une aberration chromatique et quelques traits de vitesse.
+
+COMPETENCES : trois icones en bas a gauche (Rayon / Rayon lourd / Dash) avec leur touche et leur temps de recharge.
+
+FIN DE DEMO : apres les 3 vagues, une porte futuriste apparait (glitch) au fond de la salle rouge. Approche-toi et appuie sur E : courte cinematique d ouverture, puis entre dans la lumiere pour afficher l ecran de fin.
+MENU PAUSE (Echap) : Reprendre / Parametres / Retour au titre. Le jeu est fige pendant la pause.
+Gros rayon : recharge d environ 4,5 s apres chaque tir (impossible de le spammer).
+
+--- v1.7 ---
+- Porte finale refaite : piliers larges, panneaux qui coulissent entièrement derrière, bandes de danger, barres lumineuses, linteau et seuil.
+- Écran de fin : police très grasse avec ombre en relief.
+- Reflets : le sol reflète désormais les ennemis, ROBBY, les tirs et les lumières.
+- Ennemis : yeux/visière rouges lumineux, démarche redressée (fini les "canards"), plus de vie, plus rapides, tirent plus vite et visent mieux, vagues de 3/4/5 ennemis.
+
+--- v1.8 ---
+- Nouveau compétence : BOUCLIER (touche A) : 2 s de protection (bloque les tirs), 5 s de recharge, sons dédiés. Débloqué pendant la vague 2.
+- Les compétences ne se combinent plus : pas de tir clic gauche pendant la charge du rayon rouge ou le bouclier, pas de charge/dash pendant le bouclier, etc.
+- Vague 2 : mini-séquence au ralenti (bruitage de ralenti, ROBBY t'explique le bouclier).
+- Décors : salle blanche (piliers d'angle, poutres, marquages lumineux), salle rouge (nervures, écrans, tuyaux, poutres, anneau d'arène, plinthes de danger).
+- Ennemis / ROBBY : reflets métalliques renforcés, liseré lumineux, bandes de plafond réfléchies ; ennemis un peu moins costauds qu'en 1.7 ; garde plus agressive.
+- Interface entièrement refaite (menu titre, options, pause, quêtes, HUD, sous-titres) : D.A. noir / rouge / cyan à coins coupés.
+
+--- v1.9 ---
+- 4 vagues (3 / 3 / 4 / 5 ennemis). Nouveaux ennemis : ÉCLAIR (rapide, yeux bleus, charge au corps à corps — le bouclier le repousse) et LOURD (grand, yeux violets, très résistant, tirs en éventail).
+- Gameplay plus nerveux : déplacements, tir, dash et gros rayon plus rapides ; COMBOS (enchaîne les kills / parades, la jauge se vide en 4 s) ; chaque kill rend de la vie et raccourcit les recharges ; ralenti sur chaque kill, long ralenti sur le dernier ennemi d'une vague ; PARADE PARFAITE (bouclier activé juste avant l'impact) = ralenti + recharge quasi immédiate.
+- Mur de départ : plus de blocs. Le mur reste lisse, la zone à détruire est entourée (cadre orange, équerres, réticule, flèches au sol).
+- Nouvelle porte : sas circulaire à iris, anneau tournant, marches, tours latérales ; plus de texture qui traverse les murs.
+- Nouvel écran de fin : thème noir/rouge/cyan, titre en relief avec glitch, statistiques (temps, ennemis, combo max, chutes).
+
+
+===== v2.0 =====
+- Nouveau bras du joueur (bras gauche en vue subjective) : modèle "Robotic Prosthetic Arm"
+  (allégé : textures 4096 -> 1024 px, ~3 Mo au lieu de 80 Mo). Le laser part de la main.
+- Crédit (licence CC-BY 4.0) : "Robotic Prosthetic Arm" par Daz (Darren.Hogan) - Sketchfab,
+  https://creativecommons.org/licenses/by/4.0/
+
+===== v2.1 =====
+- Deux bras : gauche (clic gauche = rayon) et droit (clic droit = gros rayon chargé), mains plus grosses.
+- Mains animées : doigts qui s'ouvrent/se ferment (repos détendu, course = poings mi-serrés,
+  tir = paume ouverte, charge = la main se contracte puis s'ouvre, bouclier = deux paumes ouvertes,
+  dash = poings serrés).
+
+===== v2.2 =====
+- Rayon normal (clic gauche) : la main gauche prend la pose "doigt tendu" et le laser sort du bout de l'index.
+- Gros rayon (clic droit) : le bras droit se lève, poing fermé qui s'ouvre peu à peu pendant la charge
+  jusqu'à la paume ouverte face à l'ennemi (façon Iron Man) ; le tir part de la paume.
+  Doigts mieux animés (poses intermédiaires, plus d'articulations "cassées").
+- Bouclier : les deux avant-bras se croisent en X, paumes ouvertes vers l'avant.
+- Retrait de tous les éléments de décor ajoutés (piliers, poutres, écrans, marquages, salle rouge) et de la porte.
+  La salle redevient vide ; après la dernière vague, l'écran de fin de démo s'affiche directement.
+
+===== v2.3 =====
+- Clic gauche : vraie main "doigt tendu" (index + pouce tendus, autres doigts en poing), le laser sort du bout de l'index.
+- Bouclier : bras croisés en X, poings fermés.
+- Décors 3D ajoutés (mur du fond / murs latéraux) :
+
+CRÉDITS DES MODÈLES 3D
+- "Robotic Prosthetic Arm" par Daz (Darren.Hogan) - Sketchfab - CC-BY 4.0
+- Drone-cible : modèle "robotic_eye" fourni par le créateur du jeu (vérifier la licence avant publication)
+
+=== V2.5 ===
+- Effets de qualité (SSAO, brouillard, lens flare, netteté, etc.) et fumées retirés : retour au rendu précédent.
+- Les drones-cibles utilisent un vrai modèle 3D d'œil robotique, avec l'anneau allumé en rouge. Ils explosent quand on les détruit.
+- Vrai mur cassable (trou irrégulier, morceaux qui tombent), tutoriel des cibles en 3 séries.
+- Menu : textes superflus retirés (protocole, système en ligne, projet, démo technique, numéros, aides en bas). ROBBY flotte dans le menu, suit la souris et fait des bips.
+- Allumage : plus aucun texte ; l'écran s'allume et le robot examine ses mains l'une après l'autre.
+
+=== V2.6 ===
+- Menus : nouveau style sci-fi (rail lumineux, traits fins, repère losange, cadre d'angle autour du titre) ; objectifs de quête allégés.
+- Tutoriel des drones : ils volent librement dans la salle et sont difficiles à toucher.
+- Cinématique d'apparition des monstres : gros plans avec dialogues (SENTINELLE) avant l'attaque.
+- Le mur de la salle blanche se reconstruit derrière le joueur (un robot pointe sa paume, la lueur gagne le mur) ; salle rouge agrandie (36 x 34).
+
+=== V2.7 ===
+- Menus : retour au style d'avant.
+- ROBBY te suit dès que le mur est cassé et que tu avances vers la salle rouge (plus rapide).
+- Mur refermé : plus aucune trace de fissure/gravats, il redevient un mur complet.
+- Ennemis : yeux rouges en arc comme ROBBY (plus de LED), esquive quand tu les vises.
+- Dash : invulnérable pendant l'élan, percute les ennemis (42 dégâts + projection) ; esquiver un tir en dashant recharge le dash et réduit le gros rayon de 2 s.
+- Écran de mort "HORS LIGNE" (Entrée pour reprendre la vague).
+
+=== V2.8 ===
+- Mort : plus de tir ni de déplacement, sons coupés pendant l'écran de mort.
+- Mur refermé : rayon d'énergie, anneaux de choc, arcs et grosse explosion finale.
+- Ennemis : modèle 3D créé dans le jeu (plus de modèle importé), voix grave et métallique différente de ROBBY.
+- Drones : esquive plus agressive, plus rapides, plus petits à toucher.
+- Menus et boîtes de dialogue : style cadre métal / grille bleue / boutons biseautés néon (orange = sélection).
+- Options : Qualité graphique Low / Mid / Epic / Ultra (résolution, reflets, post-traitement).
+
+=== V2.9 ===
+- Boites de dialogue (ROBBY / ennemis) refaites : cadre metal, bord neon cyan, plaque grise au nom, orange en accent (rouge pour les ennemis).
+- NOUVEAU 1 : boss GARDIEN-0 (vague 5) - barre de vie en haut, onde de choc a esquiver avec le DASH, renforts a mi-vie.
+- NOUVEAU 2 : cellules de reparation - les ennemis detruits en laissent parfois ; marche dessus pour te soigner.
+- NOUVEAU 3 : histoire - ROBBY retrouve la memoire entre les vagues (labo R.O.B.O.T, Dr Vance), le Gardien parle, et le journal revele la verite avant la porte finale.
+
+=== V2.10 ===
+- Boss GARDIEN-0 : skin unique (armure rouge, epaulieres, cornes, plus grand). Il est BLINDE : seules ses 3 zones lumineuses (torse, tete, reacteur dans le dos) prennent des degats. Detruis-les toutes pour le vaincre.
+- Histoire : ROBBY ne raconte plus l'histoire entre les vagues. A la place, une NOTE du Dr Vance apparait dans la salle apres chaque vague (marche dessus, E pour lire). Plus on avance, plus on comprend que Vance etait un psychopathe.
+- Cellules de reparation : petits boulons qui rebondissent ; bruit metallique quand on les ramasse.
+- Apres le boss : il laisse tomber un KATANA DE PLASMA (vert neon). Touche R = sortir/ranger. Clic gauche = coups puissants (arc de plasma). Clic droit = lance une lame de plasma.
+
+=== V2.11 ===
+- MODE DEVELOPPEUR : bouton DEV (haut gauche) ou touche F2. Arene libre, spawn Grunt/Rusher/Heavy/BOSS, vagues 1-5, katana, soin, notes, victoire. Case "Les ennemis me font des degats" a decocher pour etre invulnerable.
+- Katana tenu par la main 3D (poing ferme), nouveau modele (lame courbe, manche tresse, tsuba).
+- Clic gauche : halo de plasma autour de la lame. Clic droit : onde de plasma en arc de cercle qui traverse la salle.
+- Boss : fin de la boule rouge (onde de choc visible seulement au sol).
+- Boulons au sol : beaucoup plus gros, nouveau modele hexagonal, sons plus forts.
+
+=== V2.12 ===
+- Katana : 3 coups enchaines au clic gauche (diagonale, diagonale inverse, horizontale) avec armement, frappe rapide et retour ; trait de coupe vert a l'ecran.
+- Clic droit : grande attaque en 2 temps (la lame se charge, puis grand tranchage) qui envoie l'onde de plasma en arc.
+- Sons de katana synthetises : degainer (shiiing), rengainer, coup dans l'air, tranchage, grande onde.
+- Correction d'un bug introduit en V2.10/2.11 qui pouvait fausser le tir du laser et la position du canon.
+
+==================== V3.0 — ROGUELIKE SURVIE ====================
+Le jeu démarre directement dans la grande arène (niveau 1, poings nus).
+Commandes : ZQSD/WASD déplacement, clic gauche = attaque de l'arme choisie,
+clic droit = rayon plasma (si débloqué) / onde du katana, A = bouclier,
+MAJ = dash, 1/2/3 = poings / plasma / katana (si débloqués).
+Les ennemis laissent des cristaux bleus (XP) et des pièces. À chaque niveau,
+3 cartes d'amélioration (clic ou touches 1/2/3) : nouvelles compétences,
+niveaux 1/2/3/MAX, statistiques. Une vague toutes les 30 s ; gardien tous les 10.
+Mode DEV (bouton DEV / F2) : niveau +1, pièces, tout débloquer, vague +1...
+Note : l'ancienne histoire est désactivée (code conservé, non supprimé).
+
+==================== V3.1 ====================
+- Lueur/néon réduits (bloom et éclats), HUD épuré (compétences en bas à droite, XP en fine barre).
+- Croquis respectés : balles de plasma = points / trait fin / trait épais / faisceau massif ;
+  rayon rouge irrégulier qui grossit ; bouclier = anneaux (pointillés → plein → double anneau).
+- Katana à deux mains, 5 mouvements distincts (balayage, revers, uppercut, frappe plongeante, tourbillon final).
+- Sons : bus audio avec compresseur + réverbération légère.
+- Moins d'effets par image (cap d'ennemis réduit) pour limiter le lag.
+
+==================== V3.2 ====================
+- Arène : salle blanche de labo (plus de teinte rouge).
+- Résolution dynamique : le jeu baisse/remonte tout seul sa résolution de rendu pour tenir la fluidité.
+- Sensation des coups : hit-stop à l'impact, avancée du corps sur les coups de katana.
+- Ennemis : variations de couleur/taille, ennemis ÉLITES dorés (plus résistants) à partir de la vague 3.
+- Boutique permanente (écran de fin) : les pièces gagnées sont sauvegardées (localStorage) et achètent des bonus définitifs ; records sauvegardés.
+- Options : curseur de sensibilité souris.
+
+==================== V3.3 ====================
+- Katana : modèle 3D fourni (katana.glb, CC-BY 4.0 danielgobr481 / Sketchfab) ; lueur BLEUE du modèle utilisée partout (lame, ondes, traînées, éclats). Le vert est supprimé.
+- Cartes d'amélioration et boutique : même esthétique que les menus (panneau quadrillé, cadre métal, biseau, cyan/ambre).
+- Sol de l'arène : sombre et poli, reflète à nouveau les murs.
